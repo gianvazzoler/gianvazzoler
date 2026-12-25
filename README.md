@@ -16,4 +16,7 @@ with an exchange at NTNU.
   <img src="assets/route-light.svg" width="100%" alt="Trento, Trondheim, Montréal, Venice">
 </picture>
 
-[LinkedIn](https://linkedin.com/in/gianluigivazzoler) · [Email](mailto:gianluigi.vazzoler@gmail.com)
+<p align="center">
+  <a href="https://linkedin.com/in/gianluigivazzoler"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" width="150" alt="LinkedIn"></picture></a>
+  <a href="mailto:gianluigi.vazzoler@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" width="150" alt="Email"></picture></a>
+</p>
