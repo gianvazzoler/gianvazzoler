@@ -1,4 +1,7 @@
-# Hi, I'm Gianluigi 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Hi, I'm Gianluigi: my name seen by a thermal camera, while a small detector learns to recognise it">
+</picture>
 
 AI Engineer at **Golden Goose** (Venice), working on LLM agents and computer vision.
 I build AI tools and agentic solutions with LLM agents, MCP and RAG.
@@ -7,5 +10,10 @@ Before that: computer vision research at ÉTS Montréal (LIVIA lab) with Distech
 on knowledge distillation for compact object detectors on thermal imagery.
 M.Sc. in AI Systems and B.Sc. in Computer Engineering, University of Trento,
 with an exchange at NTNU.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/route-dark.svg">
+  <img src="assets/route-light.svg" width="100%" alt="Trento, Trondheim, Montréal, Venice">
+</picture>
 
 [LinkedIn](https://linkedin.com/in/gianluigivazzoler) · [Email](mailto:gianluigi.vazzoler@gmail.com)
